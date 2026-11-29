@@ -285,6 +285,21 @@
       }
     },
     {
+      "origin": "https://joshuamikhaiel.com.au",
+      "path": "nodes/ea/ea5d08ffa39b6982725d36d8fa2effb30f582ae08dfb12fed48d6aa7acc7e276.json",
+      "first_participated_at": "2026-11-29T05:47:10.726696Z",
+      "initial_declaration": {
+        "version": 1,
+        "josh": true
+      },
+      "latest_declaration_check_at": "2026-11-29T05:47:10.726696Z",
+      "latest_declaration_check_outcome": "valid",
+      "declaration": {
+        "version": 1,
+        "josh": true
+      }
+    },
+    {
       "origin": "https://joshuamorris.info",
       "path": "nodes/96/96e5b600de4a31e77df2925d7e56dc12bc14ffd484452ca9b51ed4aa37813705.json",
       "first_participated_at": "2026-09-06T22:51:38.044013Z",
