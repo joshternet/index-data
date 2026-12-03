@@ -137,6 +137,21 @@
       }
     },
     {
+      "origin": "https://joshmermelstein.com",
+      "path": "nodes/29/29500e3ca2746c0bd955ed5e04b52f44b619b4a4a90574e05f71eedac7922f32.json",
+      "first_participated_at": "2026-12-03T04:07:44.781276Z",
+      "initial_declaration": {
+        "version": 1,
+        "josh": true
+      },
+      "latest_declaration_check_at": "2026-12-03T04:07:44.781276Z",
+      "latest_declaration_check_outcome": "valid",
+      "declaration": {
+        "version": 1,
+        "josh": true
+      }
+    },
+    {
       "origin": "https://joshmpollock.com",
       "path": "nodes/b7/b7385d2fa6a692d57501019cee36278fedc9f31f01de4fe42a439bf73b550e1b.json",
       "first_participated_at": "2026-11-10T22:02:06.016861Z",
