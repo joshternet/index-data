@@ -9,7 +9,7 @@
         "version": 1,
         "josh": false
       },
-      "latest_declaration_check_at": "2026-12-03T00:19:03.214079Z",
+      "latest_declaration_check_at": "2026-12-04T00:19:23.721865Z",
       "latest_declaration_check_outcome": "valid",
       "declaration": {
         "version": 1,
@@ -233,7 +233,7 @@
       "initial_declaration": {
         "version": 1
       },
-      "latest_declaration_check_at": "2026-12-03T00:19:12.938977Z",
+      "latest_declaration_check_at": "2026-12-04T00:19:24.511144Z",
       "latest_declaration_check_outcome": "valid",
       "declaration": {
         "version": 1
@@ -367,7 +367,7 @@
         "version": 1,
         "josh": true
       },
-      "latest_declaration_check_at": "2026-12-03T00:19:01.697201Z",
+      "latest_declaration_check_at": "2026-12-04T00:19:22.846948Z",
       "latest_declaration_check_outcome": "valid",
       "declaration": {
         "version": 1,
