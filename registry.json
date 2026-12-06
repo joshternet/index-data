@@ -17,6 +17,21 @@
       }
     },
     {
+      "origin": "https://blog.gustavoribeiro.net",
+      "path": "nodes/f8/f8bed5179930bc82f4152c09450fd51760369b160fc5a86dd0c2c231fcd3cf76.json",
+      "first_participated_at": "2026-12-06T17:49:48.324264Z",
+      "initial_declaration": {
+        "version": 1,
+        "josh": false
+      },
+      "latest_declaration_check_at": "2026-12-06T17:49:48.324264Z",
+      "latest_declaration_check_outcome": "valid",
+      "declaration": {
+        "version": 1,
+        "josh": false
+      }
+    },
+    {
       "origin": "https://forwardbias.dev",
       "path": "nodes/3d/3d4308b94d6648755d20755b394c2c6dca25feaf8d75f3823b0509fa27b378ab.json",
       "first_participated_at": "2026-11-02T03:57:16.192677Z",
@@ -447,6 +462,21 @@
       "declaration": {
         "version": 1,
         "josh": true
+      }
+    },
+    {
+      "origin": "https://thamara.co.uk",
+      "path": "nodes/87/87d11b089c7c2f888e6368ed42835effa39ee3a3550fc17916e4e91218736fb0.json",
+      "first_participated_at": "2026-12-06T17:47:37.902985Z",
+      "initial_declaration": {
+        "version": 1,
+        "josh": false
+      },
+      "latest_declaration_check_at": "2026-12-06T17:47:37.902985Z",
+      "latest_declaration_check_outcome": "valid",
+      "declaration": {
+        "version": 1,
+        "josh": false
       }
     },
     {
