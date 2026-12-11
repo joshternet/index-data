@@ -300,6 +300,21 @@
       }
     },
     {
+      "origin": "https://joshuagarner.xyz",
+      "path": "nodes/c9/c92106916e2fe2ea1a291f14d572838fec7553ff2a5ecd831bc2ec5151322069.json",
+      "first_participated_at": "2026-12-11T05:24:01.979387Z",
+      "initial_declaration": {
+        "version": 1,
+        "josh": true
+      },
+      "latest_declaration_check_at": "2026-12-11T05:24:01.979387Z",
+      "latest_declaration_check_outcome": "valid",
+      "declaration": {
+        "version": 1,
+        "josh": true
+      }
+    },
+    {
       "origin": "https://joshuakim.studio",
       "path": "nodes/f0/f0b383ffd12ac254f8248a6cd7ccafd81c8d5b9e3f3b512077e5f1e267cbc454.json",
       "first_participated_at": "2026-11-01T09:42:06.052903Z",
