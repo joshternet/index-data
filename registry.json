@@ -435,6 +435,21 @@
       }
     },
     {
+      "origin": "https://joshwithers.photos",
+      "path": "nodes/7c/7c2c43bc44e9cdd076467ddce30c8347c229b074336e7080233c16cbb6c8b311.json",
+      "first_participated_at": "2026-12-14T17:25:53.126912Z",
+      "initial_declaration": {
+        "version": 1,
+        "josh": true
+      },
+      "latest_declaration_check_at": "2026-12-14T17:25:53.126912Z",
+      "latest_declaration_check_outcome": "valid",
+      "declaration": {
+        "version": 1,
+        "josh": true
+      }
+    },
+    {
       "origin": "https://levinger.net",
       "path": "nodes/3b/3bc7d62912662e60f754bd0e1ff037d02ee23b8596daf40104fa73f4c3c8da7a.json",
       "first_participated_at": "2026-11-13T22:02:05.972697Z",
