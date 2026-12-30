@@ -9,7 +9,7 @@
         "version": 1,
         "josh": false
       },
-      "latest_declaration_check_at": "2026-12-29T05:01:59.701702Z",
+      "latest_declaration_check_at": "2026-12-30T05:02:06.439687Z",
       "latest_declaration_check_outcome": "valid",
       "declaration": {
         "version": 1,
@@ -39,7 +39,7 @@
         "version": 1,
         "josh": true
       },
-      "latest_declaration_check_at": "2026-12-29T05:01:36.20133Z",
+      "latest_declaration_check_at": "2026-12-30T05:01:54.061003Z",
       "latest_declaration_check_outcome": "valid",
       "declaration": {
         "version": 1,
@@ -54,7 +54,7 @@
         "version": 1,
         "josh": true
       },
-      "latest_declaration_check_at": "2026-12-29T05:01:34.817513Z",
+      "latest_declaration_check_at": "2026-12-30T05:01:50.580103Z",
       "latest_declaration_check_outcome": "valid",
       "declaration": {
         "version": 1,
@@ -69,7 +69,7 @@
         "version": 1,
         "josh": true
       },
-      "latest_declaration_check_at": "2026-12-29T05:01:42.279074Z",
+      "latest_declaration_check_at": "2026-12-30T05:01:53.560729Z",
       "latest_declaration_check_outcome": "valid",
       "declaration": {
         "version": 1,
@@ -144,7 +144,7 @@
         "version": 1,
         "josh": true
       },
-      "latest_declaration_check_at": "2026-12-29T05:02:06.443703Z",
+      "latest_declaration_check_at": "2026-12-30T05:07:26.191922Z",
       "latest_declaration_check_outcome": "valid",
       "declaration": {
         "version": 1,
@@ -159,7 +159,7 @@
         "version": 1,
         "josh": true
       },
-      "latest_declaration_check_at": "2026-12-29T05:01:55.090141Z",
+      "latest_declaration_check_at": "2026-12-30T05:02:07.699239Z",
       "latest_declaration_check_outcome": "valid",
       "declaration": {
         "version": 1,
@@ -174,7 +174,7 @@
         "version": 1,
         "josh": true
       },
-      "latest_declaration_check_at": "2026-12-29T05:06:10.809668Z",
+      "latest_declaration_check_at": "2026-12-30T05:06:25.589694Z",
       "latest_declaration_check_outcome": "valid",
       "declaration": {
         "version": 1,
@@ -204,7 +204,7 @@
         "version": 1,
         "josh": true
       },
-      "latest_declaration_check_at": "2026-12-29T05:01:49.684815Z",
+      "latest_declaration_check_at": "2026-12-30T05:01:59.388151Z",
       "latest_declaration_check_outcome": "valid",
       "declaration": {
         "version": 1,
@@ -234,7 +234,7 @@
         "version": 1,
         "josh": true
       },
-      "latest_declaration_check_at": "2026-12-29T05:01:51.761709Z",
+      "latest_declaration_check_at": "2026-12-30T05:02:08.156565Z",
       "latest_declaration_check_outcome": "valid",
       "declaration": {
         "version": 1,
@@ -248,7 +248,7 @@
       "initial_declaration": {
         "version": 1
       },
-      "latest_declaration_check_at": "2026-12-29T05:01:55.15782Z",
+      "latest_declaration_check_at": "2026-12-30T05:07:28.052975Z",
       "latest_declaration_check_outcome": "valid",
       "declaration": {
         "version": 1
@@ -262,7 +262,7 @@
         "version": 1,
         "josh": true
       },
-      "latest_declaration_check_at": "2026-12-29T05:01:55.201957Z",
+      "latest_declaration_check_at": "2026-12-30T05:02:04.655399Z",
       "latest_declaration_check_outcome": "valid",
       "declaration": {
         "version": 1,
@@ -352,7 +352,7 @@
         "version": 1,
         "josh": true
       },
-      "latest_declaration_check_at": "2026-12-29T05:01:52.283583Z",
+      "latest_declaration_check_at": "2026-12-30T05:02:12.491785Z",
       "latest_declaration_check_outcome": "valid",
       "declaration": {
         "version": 1,
@@ -382,7 +382,7 @@
         "version": 1,
         "josh": true
       },
-      "latest_declaration_check_at": "2026-12-29T05:01:40.191723Z",
+      "latest_declaration_check_at": "2026-12-30T05:01:53.219262Z",
       "latest_declaration_check_outcome": "valid",
       "declaration": {
         "version": 1,
@@ -397,7 +397,7 @@
         "version": 1,
         "josh": true
       },
-      "latest_declaration_check_at": "2026-12-29T05:01:47.053753Z",
+      "latest_declaration_check_at": "2026-12-30T05:01:57.615587Z",
       "latest_declaration_check_outcome": "valid",
       "declaration": {
         "version": 1,
@@ -412,7 +412,7 @@
         "version": 1,
         "josh": true
       },
-      "latest_declaration_check_at": "2026-12-29T05:01:55.092431Z",
+      "latest_declaration_check_at": "2026-12-30T05:02:04.249387Z",
       "latest_declaration_check_outcome": "valid",
       "declaration": {
         "version": 1,
@@ -427,7 +427,7 @@
         "version": 1,
         "josh": true
       },
-      "latest_declaration_check_at": "2026-12-29T05:01:52.45139Z",
+      "latest_declaration_check_at": "2026-12-30T05:02:00.054868Z",
       "latest_declaration_check_outcome": "valid",
       "declaration": {
         "version": 1,
@@ -465,6 +465,21 @@
       }
     },
     {
+      "origin": "https://lewiscoding.com",
+      "path": "nodes/42/426e75649cb12e0c814877992b76ac84cc2982828c46aaf3813c7b6c85af75e3.json",
+      "first_participated_at": "2026-12-30T05:01:55.108798Z",
+      "initial_declaration": {
+        "version": 1,
+        "josh": true
+      },
+      "latest_declaration_check_at": "2026-12-30T05:01:55.108798Z",
+      "latest_declaration_check_outcome": "valid",
+      "declaration": {
+        "version": 1,
+        "josh": true
+      }
+    },
+    {
       "origin": "https://marriedbyjosh.com",
       "path": "nodes/b1/b16965ed5021990cc80046c81da07f249be923bd8b7ce5c9cc8ee4cfd9479864.json",
       "first_participated_at": "2026-11-12T01:52:47.097304Z",
@@ -472,7 +487,7 @@
         "version": 1,
         "josh": true
       },
-      "latest_declaration_check_at": "2026-12-29T05:01:53.587633Z",
+      "latest_declaration_check_at": "2026-12-30T05:02:02.226774Z",
       "latest_declaration_check_outcome": "valid",
       "declaration": {
         "version": 1,
@@ -487,7 +502,7 @@
         "version": 1,
         "josh": true
       },
-      "latest_declaration_check_at": "2026-12-29T05:01:27.645097Z",
+      "latest_declaration_check_at": "2026-12-30T05:01:48.781627Z",
       "latest_declaration_check_outcome": "valid",
       "declaration": {
         "version": 1,
@@ -517,7 +532,7 @@
         "version": 1,
         "josh": false
       },
-      "latest_declaration_check_at": "2026-12-29T05:01:25.783895Z",
+      "latest_declaration_check_at": "2026-12-30T05:01:27.336717Z",
       "latest_declaration_check_outcome": "valid",
       "declaration": {
         "version": 1,
@@ -532,7 +547,7 @@
         "version": 1,
         "josh": true
       },
-      "latest_declaration_check_at": "2026-12-29T05:01:54.695509Z",
+      "latest_declaration_check_at": "2026-12-30T05:02:03.570834Z",
       "latest_declaration_check_outcome": "valid",
       "declaration": {
         "version": 1,
@@ -547,7 +562,7 @@
         "version": 1,
         "josh": true
       },
-      "latest_declaration_check_at": "2026-12-29T05:01:56.045902Z",
+      "latest_declaration_check_at": "2026-12-30T05:02:15.900095Z",
       "latest_declaration_check_outcome": "valid",
       "declaration": {
         "version": 1,
@@ -592,7 +607,7 @@
         "version": 1,
         "josh": true
       },
-      "latest_declaration_check_at": "2026-12-29T05:01:34.817468Z",
+      "latest_declaration_check_at": "2026-12-30T05:01:50.283604Z",
       "latest_declaration_check_outcome": "valid",
       "declaration": {
         "version": 1,
@@ -607,7 +622,7 @@
         "version": 1,
         "josh": true
       },
-      "latest_declaration_check_at": "2026-12-29T05:01:13.635895Z",
+      "latest_declaration_check_at": "2026-12-30T05:01:25.980033Z",
       "latest_declaration_check_outcome": "valid",
       "declaration": {
         "version": 1,
