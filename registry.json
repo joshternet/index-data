@@ -540,6 +540,21 @@
       }
     },
     {
+      "origin": "https://thenewleafjournal.com",
+      "path": "nodes/a6/a63aebc1bddf2a94469b3258fcaf7526c3e1f5897cd0c7f803aa3f1db9538082.json",
+      "first_participated_at": "2026-12-31T07:36:19.653278Z",
+      "initial_declaration": {
+        "version": 1,
+        "josh": false
+      },
+      "latest_declaration_check_at": "2026-12-31T07:36:19.653278Z",
+      "latest_declaration_check_outcome": "valid",
+      "declaration": {
+        "version": 1,
+        "josh": false
+      }
+    },
+    {
       "origin": "https://www.chrisminnick.com",
       "path": "nodes/fa/fa5d426157468366827f81f1d611385dbe9a8e863242c10882cbb7ed7552f1f2.json",
       "first_participated_at": "2026-11-02T19:18:57.470121Z",
